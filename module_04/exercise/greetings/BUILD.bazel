@@ -1,0 +1,12 @@
+load("@rules_go//go:def.bzl", "go_library")
+
+go_library(
+    name = "greetings",
+    srcs = [
+        "greetings.go",
+        "languages.go",
+    ],
+    importpath = "example.com/course/greetings",
+    visibility = ["//visibility:public"],
+    deps = ["//greetings/internal/format"],
+)

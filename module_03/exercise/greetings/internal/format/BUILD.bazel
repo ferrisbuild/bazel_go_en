@@ -1,0 +1,8 @@
+load("@rules_go//go:def.bzl", "go_library")
+
+go_library(
+    name = "format",
+    srcs = ["format.go"],
+    importpath = "example.com/course/greetings/internal/format",
+    visibility = ["//greetings:__subpackages__"],
+)
